@@ -24,15 +24,17 @@ Partial Class FRVenta
     Private Sub InitializeComponent()
         Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(FRVenta))
         Me.DateTimePicker1 = New System.Windows.Forms.DateTimePicker()
-        Me.TextBox1 = New System.Windows.Forms.TextBox()
-        Me.TextBox2 = New System.Windows.Forms.TextBox()
-        Me.TextBox3 = New System.Windows.Forms.TextBox()
+        Me.TBVendedor = New System.Windows.Forms.TextBox()
+        Me.TBCliente = New System.Windows.Forms.TextBox()
+        Me.TBCantidad = New System.Windows.Forms.TextBox()
         Me.Label1 = New System.Windows.Forms.Label()
         Me.Label2 = New System.Windows.Forms.Label()
         Me.Label3 = New System.Windows.Forms.Label()
         Me.Label4 = New System.Windows.Forms.Label()
         Me.DataGridView1 = New System.Windows.Forms.DataGridView()
+        Me.DGVProductos = New System.Windows.Forms.DataGridView()
         CType(Me.DataGridView1, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.DGVProductos, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
         '
         'DateTimePicker1
@@ -43,26 +45,26 @@ Partial Class FRVenta
         Me.DateTimePicker1.Size = New System.Drawing.Size(137, 20)
         Me.DateTimePicker1.TabIndex = 0
         '
-        'TextBox1
+        'TBVendedor
         '
-        Me.TextBox1.Location = New System.Drawing.Point(106, 88)
-        Me.TextBox1.Name = "TextBox1"
-        Me.TextBox1.Size = New System.Drawing.Size(100, 20)
-        Me.TextBox1.TabIndex = 1
+        Me.TBVendedor.Location = New System.Drawing.Point(106, 88)
+        Me.TBVendedor.Name = "TBVendedor"
+        Me.TBVendedor.Size = New System.Drawing.Size(100, 20)
+        Me.TBVendedor.TabIndex = 1
         '
-        'TextBox2
+        'TBCliente
         '
-        Me.TextBox2.Location = New System.Drawing.Point(106, 149)
-        Me.TextBox2.Name = "TextBox2"
-        Me.TextBox2.Size = New System.Drawing.Size(100, 20)
-        Me.TextBox2.TabIndex = 2
+        Me.TBCliente.Location = New System.Drawing.Point(106, 149)
+        Me.TBCliente.Name = "TBCliente"
+        Me.TBCliente.Size = New System.Drawing.Size(100, 20)
+        Me.TBCliente.TabIndex = 2
         '
-        'TextBox3
+        'TBCantidad
         '
-        Me.TextBox3.Location = New System.Drawing.Point(106, 200)
-        Me.TextBox3.Name = "TextBox3"
-        Me.TextBox3.Size = New System.Drawing.Size(64, 20)
-        Me.TextBox3.TabIndex = 3
+        Me.TBCantidad.Location = New System.Drawing.Point(106, 200)
+        Me.TBCantidad.Name = "TBCantidad"
+        Me.TBCantidad.Size = New System.Drawing.Size(64, 20)
+        Me.TBCantidad.TabIndex = 3
         '
         'Label1
         '
@@ -108,36 +110,47 @@ Partial Class FRVenta
         Me.DataGridView1.Size = New System.Drawing.Size(240, 150)
         Me.DataGridView1.TabIndex = 8
         '
+        'DGVProductos
+        '
+        Me.DGVProductos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize
+        Me.DGVProductos.Location = New System.Drawing.Point(344, 70)
+        Me.DGVProductos.Name = "DGVProductos"
+        Me.DGVProductos.Size = New System.Drawing.Size(389, 150)
+        Me.DGVProductos.TabIndex = 9
+        '
         'FRVenta
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.BackgroundImage = CType(resources.GetObject("$this.BackgroundImage"), System.Drawing.Image)
         Me.ClientSize = New System.Drawing.Size(800, 450)
+        Me.Controls.Add(Me.DGVProductos)
         Me.Controls.Add(Me.DataGridView1)
         Me.Controls.Add(Me.Label4)
         Me.Controls.Add(Me.Label3)
         Me.Controls.Add(Me.Label2)
         Me.Controls.Add(Me.Label1)
-        Me.Controls.Add(Me.TextBox3)
-        Me.Controls.Add(Me.TextBox2)
-        Me.Controls.Add(Me.TextBox1)
+        Me.Controls.Add(Me.TBCantidad)
+        Me.Controls.Add(Me.TBCliente)
+        Me.Controls.Add(Me.TBVendedor)
         Me.Controls.Add(Me.DateTimePicker1)
         Me.Name = "FRVenta"
         Me.Text = "Venta Productos"
         CType(Me.DataGridView1, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.DGVProductos, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ResumeLayout(False)
         Me.PerformLayout()
 
     End Sub
 
     Friend WithEvents DateTimePicker1 As DateTimePicker
-    Friend WithEvents TextBox1 As TextBox
-    Friend WithEvents TextBox2 As TextBox
-    Friend WithEvents TextBox3 As TextBox
+    Friend WithEvents TBVendedor As TextBox
+    Friend WithEvents TBCliente As TextBox
+    Friend WithEvents TBCantidad As TextBox
     Friend WithEvents Label1 As Label
     Friend WithEvents Label2 As Label
     Friend WithEvents Label3 As Label
     Friend WithEvents Label4 As Label
     Friend WithEvents DataGridView1 As DataGridView
+    Friend WithEvents DGVProductos As DataGridView
 End Class

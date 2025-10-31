@@ -26,8 +26,8 @@ Partial Class FInicio
         Me.TBUsuario = New System.Windows.Forms.TextBox()
         Me.TBPass = New System.Windows.Forms.TextBox()
         Me.BIngresar = New System.Windows.Forms.Button()
-        Me.Label1 = New System.Windows.Forms.Label()
-        Me.Label2 = New System.Windows.Forms.Label()
+        Me.LUsuario = New System.Windows.Forms.Label()
+        Me.LPass = New System.Windows.Forms.Label()
         Me.PictureBox1 = New System.Windows.Forms.PictureBox()
         Me.LMensaje = New System.Windows.Forms.Label()
         CType(Me.PictureBox1, System.ComponentModel.ISupportInitialize).BeginInit()
@@ -58,25 +58,25 @@ Partial Class FInicio
         Me.BIngresar.Text = "LOGIN"
         Me.BIngresar.UseVisualStyleBackColor = False
         '
-        'Label1
+        'LUsuario
         '
-        Me.Label1.AutoSize = True
-        Me.Label1.Font = New System.Drawing.Font("Comic Sans MS", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label1.Location = New System.Drawing.Point(298, 185)
-        Me.Label1.Name = "Label1"
-        Me.Label1.Size = New System.Drawing.Size(67, 23)
-        Me.Label1.TabIndex = 3
-        Me.Label1.Text = "Usuario"
+        Me.LUsuario.AutoSize = True
+        Me.LUsuario.Font = New System.Drawing.Font("Comic Sans MS", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.LUsuario.Location = New System.Drawing.Point(298, 185)
+        Me.LUsuario.Name = "LUsuario"
+        Me.LUsuario.Size = New System.Drawing.Size(67, 23)
+        Me.LUsuario.TabIndex = 3
+        Me.LUsuario.Text = "Usuario"
         '
-        'Label2
+        'LPass
         '
-        Me.Label2.AutoSize = True
-        Me.Label2.Font = New System.Drawing.Font("Arial Rounded MT Bold", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label2.Location = New System.Drawing.Point(287, 264)
-        Me.Label2.Name = "Label2"
-        Me.Label2.Size = New System.Drawing.Size(102, 18)
-        Me.Label2.TabIndex = 4
-        Me.Label2.Text = "Contraseña"
+        Me.LPass.AutoSize = True
+        Me.LPass.Font = New System.Drawing.Font("Arial Rounded MT Bold", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.LPass.Location = New System.Drawing.Point(287, 264)
+        Me.LPass.Name = "LPass"
+        Me.LPass.Size = New System.Drawing.Size(102, 18)
+        Me.LPass.TabIndex = 4
+        Me.LPass.Text = "Contraseña"
         '
         'PictureBox1
         '
@@ -107,8 +107,8 @@ Partial Class FInicio
         Me.ClientSize = New System.Drawing.Size(664, 450)
         Me.Controls.Add(Me.LMensaje)
         Me.Controls.Add(Me.PictureBox1)
-        Me.Controls.Add(Me.Label2)
-        Me.Controls.Add(Me.Label1)
+        Me.Controls.Add(Me.LPass)
+        Me.Controls.Add(Me.LUsuario)
         Me.Controls.Add(Me.BIngresar)
         Me.Controls.Add(Me.TBPass)
         Me.Controls.Add(Me.TBUsuario)
@@ -123,8 +123,8 @@ Partial Class FInicio
     Friend WithEvents TBUsuario As TextBox
     Friend WithEvents TBPass As TextBox
     Friend WithEvents BIngresar As Button
-    Friend WithEvents Label1 As Label
-    Friend WithEvents Label2 As Label
+    Friend WithEvents LUsuario As Label
+    Friend WithEvents LPass As Label
     Friend WithEvents PictureBox1 As PictureBox
     Friend WithEvents LMensaje As Label
 End Class
